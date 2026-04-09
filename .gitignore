@@ -1,5 +1,5 @@
-# Nested git repository
-SwiftChop/
+# Nested git repository (excluding this for now - will handle separately)
+# SwiftChop/
 
 # Dependencies
 node_modules/
